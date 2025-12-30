@@ -1,0 +1,124 @@
+==================================================
+      STUDENT GRADE CALCULATOR
+==================================================
+Enter number of students: 2
+
+=== STUDENT 1 ===
+Student name: vinay
+Math: 30
+Science: 49
+English: 59
+
+=== STUDENT 2 ===
+Student name: cherry
+Math: 345
+Enter a number between 0 and 100
+Math: 65
+Science: 87
+English: 98
+
+============================================================     
+RESULTS SUMMARY
+============================================================     
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+vinay                |  46.0 |   F   | Failed. Please seek help from teacher.
+cherry               |  83.3 |   B   | Very Good! You're doing well.
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+
+==================================================
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+CLASS STATISTICS
+==================================================
+Total Students : 2
+Class Average  : 64.7
+==================================================
+Total Students : 2
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+
+Class Average  : 64.7
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+
+Highest Average: 83.3 (cherry)
+Lowest Average : 46.0 (vinay)
+
+Thank you for using the Grade Calculator!
+
+Thank you for using the Grade Calculator!
+Thank you for using the Grade Calculator!

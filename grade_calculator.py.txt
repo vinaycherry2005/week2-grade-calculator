@@ -1,0 +1,99 @@
+# Student Grade Calculator
+# Week 2 Project - Control Flow & Data Structures
+
+def calculate_grade(average):
+    if average >= 90:
+        return 'A', 'Excellent! Keep up the great work!'
+    elif average >= 80:
+        return 'B', 'Very Good! You\'re doing well.'
+    elif average >= 70:
+        return 'C', 'Good. Room for improvement.'
+    elif average >= 60:
+        return 'D', 'Needs Improvement. Please study more.'
+    else:
+        return 'F', 'Failed. Please seek help from teacher.'
+
+
+def get_valid_number(prompt, min_val=0, max_val=100):
+    while True:
+        try:
+            value = float(input(prompt))
+            if min_val <= value <= max_val:
+                return value
+            print(f"Enter a number between {min_val} and {max_val}")
+        except ValueError:
+            print("Invalid input! Enter a number.")
+
+
+def main():
+    print("=" * 50)
+    print("      STUDENT GRADE CALCULATOR")
+    print("=" * 50)
+
+    while True:
+        try:
+            num_students = int(input("Enter number of students: "))
+            if num_students > 0:
+                break
+            print("Number must be positive.")
+        except ValueError:
+            print("Enter a valid integer.")
+
+    subjects = ["Math", "Science", "English"]
+    students = []
+
+    for i in range(num_students):
+        print(f"\n=== STUDENT {i + 1} ===")
+
+        name = input("Student name: ").strip()
+        while not name:
+            print("Name cannot be empty.")
+            name = input("Student name: ").strip()
+
+        marks = []
+        for subject in subjects:
+            marks.append(get_valid_number(f"{subject}: "))
+
+        average = sum(marks) / len(marks)
+        grade, comment = calculate_grade(average)
+
+        students.append({
+            "name": name,
+            "marks": marks,
+            "average": average,
+            "grade": grade,
+            "comment": comment
+        })
+
+    print("\n" + "=" * 60)
+    print("RESULTS SUMMARY")
+    print("=" * 60)
+    print(f"{'Name':<20} | {'Avg':>5} | {'Grade':^5} | Comment")
+    print("-" * 60)
+
+    for s in students:
+        print(f"{s['name']:<20} | {s['average']:>5.1f} | {s['grade']:^5} | {s['comment']}")
+
+    averages = [s['average'] for s in students]
+
+    print("\n" + "=" * 50)
+    print("CLASS STATISTICS")
+    print("=" * 50)
+    print(f"Total Students : {num_students}")
+    print(f"Class Average  : {sum(averages) / len(averages):.1f}")
+
+    top_student = max(students, key=lambda x: x['average'])
+    low_student = min(students, key=lambda x: x['average'])
+
+    print(f"Highest Average: {top_student['average']:.1f} ({top_student['name']})")
+    print(f"Lowest Average : {low_student['average']:.1f} ({low_student['name']})")
+
+    print("\nThank you for using the Grade Calculator!")
+
+
+if __name__ == "__main__":
+    main()
+
+
+
+
